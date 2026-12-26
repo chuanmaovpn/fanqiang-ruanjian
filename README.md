@@ -1,6 +1,6 @@
 # 翻墙软件推荐怎么看？三类翻墙软件的区别和选法
 
-> 这份说明由 [船锚VPN](https://getchuanmao.com) 团队维护。我们自己做翻墙软件，所以这里不点名、不排名，只讲翻墙软件分哪几类、各适合谁、在哪下载才安全。
+> 这份说明由 [船锚VPN](https://getchuanmao.com/?from=github-zh-fanqiang-ruanjian) 团队维护。我们自己做翻墙软件，所以这里不点名、不排名，只讲翻墙软件分哪几类、各适合谁、在哪下载才安全。
 
 搜「翻墙软件推荐」「翻墙软件哪个好用」，看到的名字很多，其实只有三类。先分清类别，再挑具体的软件。
 
@@ -45,19 +45,19 @@
 
 ## 船锚属于第一类
 
-[船锚VPN](https://getchuanmao.com) 是 VPN App：
+[船锚VPN](https://getchuanmao.com/?from=github-zh-fanqiang-ruanjian) 是 VPN App：
 
 - 安卓和 Windows 的安装文件都在官网；iPhone 走苹果官方的 TestFlight（中国区 Apple ID 也能装）。
 - 点一下连接，整台设备都能用；国内 App 直接连接，不用来回开关。
 - 线路被封时自动切换。
 - 可以先试：新用户 7 天免费，不用绑卡，到期不自动续费；试用结束后每天还有 200 MB 免费流量。
 
-下载：<https://getchuanmao.com/#download>
+下载：[getchuanmao.com](https://getchuanmao.com/?from=github-zh-fanqiang-ruanjian#download)
 
 ## 延伸阅读
 
-- [梯子、翻墙软件在哪下载才安全？](https://getchuanmao.com/guide-download-safe.html)
-- [VPN、代理、加速器有什么区别？](https://getchuanmao.com/guide-vpn-vs-proxy.html)
-- [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html)
-- [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html)
-- [全部使用指南](https://getchuanmao.com/guide.html)
+- [梯子、翻墙软件在哪下载才安全？](https://getchuanmao.com/guide-download-safe.html?from=github-zh-fanqiang-ruanjian)
+- [VPN、代理、加速器有什么区别？](https://getchuanmao.com/guide-vpn-vs-proxy.html?from=github-zh-fanqiang-ruanjian)
+- [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html?from=github-zh-fanqiang-ruanjian)
+- [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html?from=github-zh-fanqiang-ruanjian)
+- [全部使用指南](https://getchuanmao.com/guide.html?from=github-zh-fanqiang-ruanjian)
