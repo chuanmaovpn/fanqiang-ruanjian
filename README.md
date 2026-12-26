@@ -50,7 +50,7 @@
 - 安卓和 Windows 的安装文件都在官网；iPhone 走苹果官方的 TestFlight（中国区 Apple ID 也能装）。
 - 点一下连接，整台设备都能用；国内 App 直接连接，不用来回开关。
 - 线路被封时自动切换。
-- 可以先试：新用户 7 天免费，不用绑卡，到期不自动续费；试用结束后每天还有 200 MB 免费流量。
+- 可以先试：新用户 7 天免费，到期不自动续费；试用结束后每天还有 200 MB 免费流量。
 
 下载：[getchuanmao.com](https://getchuanmao.com/?from=github-zh-fanqiang-ruanjian#download)
 
